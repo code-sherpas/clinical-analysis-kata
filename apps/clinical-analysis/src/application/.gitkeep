@@ -1,0 +1,5 @@
+# Application layer — use cases and ports (interfaces).
+#
+# Place use cases that orchestrate the domain in ./services (or similar).
+# Ports that describe what the application needs from the outside world
+# live in ./ports.

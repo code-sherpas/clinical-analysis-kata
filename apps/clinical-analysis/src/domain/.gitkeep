@@ -1,0 +1,4 @@
+# Domain layer — place your entities, value objects and domain services here.
+#
+# This layer should not depend on Express, Prisma, HTTP clients or any other
+# piece of infrastructure. Only pure TypeScript.

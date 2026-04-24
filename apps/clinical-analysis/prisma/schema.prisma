@@ -1,0 +1,28 @@
+// Prisma schema for the clinical-analysis app.
+//
+// The kata does not force you to use Postgres — use it (or not) as you see fit:
+// caching analyses, storing computed signals, persisting timelines, etc.
+//
+// To apply changes during the exercise:
+//   npm run prisma:push      (no migration history, fast iteration)
+//   npm run prisma:migrate   (creates a migration file)
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// Example model to get you started. Remove, rename or extend freely.
+model PatientSnapshot {
+  id        String   @id @default(cuid())
+  patientId String
+  payload   Json
+  createdAt DateTime @default(now())
+
+  @@index([patientId])
+  @@index([createdAt])
+}
