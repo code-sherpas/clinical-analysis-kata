@@ -1,6 +1,6 @@
-# Code Sherpas Pair Programming Kata
 
-## 🧪 "Clinical Analysis Kata — Building the Patient Picture"
+
+# 🧪 "Clinical Analysis Kata — Building the Patient Picture"
 
 Pair programming kata para el proceso de selección de **Buchinger**.
 
