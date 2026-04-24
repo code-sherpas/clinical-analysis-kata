@@ -122,6 +122,8 @@ curl http://localhost:3001/health
 curl http://localhost:3002/health
 ```
 
+> 💡 Una colección completa de comandos `curl` para explorar las fuentes y cada escenario por paciente está en [`docs/exploring.md`](docs/exploring.md).
+
 ---
 
 ## Fuentes de datos disponibles
